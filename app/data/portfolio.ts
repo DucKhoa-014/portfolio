@@ -91,7 +91,7 @@ export const profileData: ProfileType = {
   profileImage: {
     image: "/khoa-profile.png",
     lqip: "",
-    alt: "Ngo Duc Khoa — Data & Business Analyst",
+    alt: "Ngo Duc Khoa - Data & Business Analyst",
   },
   shortBio:
     "I'm Ngo Duc Khoa, a Business Administration graduate based in Ho Chi Minh City, Vietnam, open to local and international opportunities. I combine SQL, Python, Excel, and Power BI with structured business analysis to diagnose operational problems and deliver clear, practical recommendations.",
@@ -108,10 +108,10 @@ export const profileData: ProfileType = {
       { text: " and ", },
       { text: "business requirements engineering", strong: true },
       {
-        text: ". Based in Ho Chi Minh City, Vietnam—and shaped by an international exchange semester in Germany—I focus on turning messy operational and survey datasets into dashboards, build-ready specifications, and recommendations teams can act on.",
+        text: ". I focus on turning messy operational and survey datasets into dashboards, build-ready specifications, and recommendations teams can act on.",
       },
     ]),
-    p("Soft Skills", "h3"),
+    p("Soft Skills", "h2"),
     ...bullets([
       [
         { text: "Attention to detail: ", strong: true },
@@ -132,60 +132,60 @@ export const profileData: ProfileType = {
     ...bullets([
       [
         { text: "Python (pandas)", href: "https://pandas.pydata.org" },
-        { text: " — Data cleaning, multi-select reshaping, and IQR outlier filtering" },
+        { text: " - Data cleaning, multi-select reshaping, and IQR outlier filtering" },
       ],
       [
         { text: "SQL Server", href: "https://www.microsoft.com/sql-server" },
-        { text: " — Relational schema preparation, indexing, and analytical queries" },
+        { text: " - Relational schema preparation, indexing, and analytical queries" },
       ],
       [
         { text: "Microsoft Excel (MOS Certified)", href: "https://www.microsoft.com/microsoft-365/excel" },
-        { text: " — Pivot cross-checks, quantitative modeling, and spreadsheet analysis" },
+        { text: " - Pivot cross-checks, quantitative modeling, and spreadsheet analysis" },
       ],
       [
         { text: "Star Schema Data Modeling", href: "https://learn.microsoft.com/power-bi/guidance/star-schema" },
-        { text: " — Fact and dimension modeling for consistent KPI reporting" },
+        { text: " - Fact and dimension modeling for consistent KPI reporting" },
       ],
     ]),
     p("Business Intelligence & Visualization", "h3"),
     ...bullets([
       [
         { text: "Power BI", href: "https://powerbi.microsoft.com" },
-        { text: " — Interactive multi-page executive and operational dashboards" },
+        { text: " - Interactive multi-page executive and operational dashboards" },
       ],
       [
         { text: "Power Query", href: "https://learn.microsoft.com/power-query/" },
-        { text: " — Automated ETL, null handling, and category standardization" },
+        { text: " - Automated ETL, null handling, and category standardization" },
       ],
       [
         { text: "DAX", href: "https://learn.microsoft.com/dax/" },
-        { text: " — KPI measures, YoY/MoM time intelligence, and sample-size guards" },
+        { text: " - KPI measures, YoY/MoM time intelligence, and sample-size guards" },
       ],
     ]),
     p("Business Analysis & Product Design", "h3"),
     ...bullets([
       [
         { text: "Jira", href: "https://www.atlassian.com/software/jira" },
-        { text: " — Epics, user stories, Gherkin acceptance criteria, and 38-case RTMs" },
+        { text: " - Epics, user stories, Gherkin acceptance criteria, and 38-case RTMs" },
       ],
       [
         { text: "Figma", href: "https://www.figma.com" },
-        { text: " — Interactive UI prototypes for self-service patient and staff workflows" },
+        { text: " - Interactive UI prototypes for self-service patient and staff workflows" },
       ],
       [
         { text: "draw.io", href: "https://www.drawio.com" },
-        { text: " — AS-IS and TO-BE business process mapping" },
+        { text: " - AS-IS and TO-BE business process mapping" },
       ],
     ]),
     p("Analytical Thinking & Languages", "h3"),
     ...bullets([
       [
         { text: "Statistical & Survey Analysis", href: "https://github.com/DucKhoa-014" },
-        { text: " — Observational confounding checks, descriptive statistics, and practical recommendations" },
+        { text: " - Observational confounding checks, descriptive statistics, and practical recommendations" },
       ],
       [
         { text: "English Proficiency", href: "/about" },
-        { text: " — IELTS 7.0 · TOEIC 950 (comfortable working with international teams)" },
+        { text: " - IELTS 7.0 · TOEIC 950 (comfortable working with international teams)" },
       ],
     ]),
   ],
@@ -194,7 +194,7 @@ export const profileData: ProfileType = {
 export const jobsData: JobType[] = [
   {
     _id: "job-vpbank",
-    name: "VPBank — Thu Duc Branch",
+    name: "VPBank - Thu Duc Branch",
     jobTitle: "Business Development Intern (SME Department)",
     logo: "/icons/vpbank.svg",
     url: "https://www.vpbank.com.vn",
@@ -271,7 +271,7 @@ export const projectsData: ProjectType[] = [
         },
         { text: "110,527 scheduled medical appointments", strong: true },
         {
-          text: ", 22,319 visits were missed—a historical baseline no-show rate of ",
+          text: ", 22,319 visits were missed - a historical baseline no-show rate of ",
         },
         { text: "20.19%", strong: true },
         {
@@ -310,7 +310,7 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case1-waiting.jpg",
         "Waiting Time Analysis Power BI page",
-        "Power BI Page 2 of 4 — Waiting Time Analysis: no-show rate climbs from 4.65% same-day to 34.15% at 31–60 days."
+        "Power BI Page 2 of 4 - Waiting Time Analysis: no-show rate climbs from 4.65% same-day to 34.15% at 31–60 days."
       ),
       p("Key Findings & Proposed Solution", "h2"),
       ...bullets([
@@ -329,7 +329,7 @@ export const projectsData: ProjectType[] = [
         [
           { text: "Careful observational reading of SMS data: ", strong: true },
           {
-            text: "Appointments with an SMS recorded showed a 27.57% no-show rate versus 16.70% without SMS—because reminders were sent predominantly to longer-wait bookings. Flagged explicitly so stakeholders do not misinterpret correlation as causation.",
+            text: "Appointments with an SMS recorded showed a 27.57% no-show rate versus 16.70% without SMS - because reminders were sent predominantly to longer-wait bookings. Flagged explicitly so stakeholders do not misinterpret correlation as causation.",
           },
         ],
         [
@@ -342,7 +342,7 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case1-sms.jpg",
         "SMS Reminder Analysis Power BI page",
-        "Power BI Page 3 of 4 — SMS Reminder Analysis comparing attendance volume and waiting-time confounding."
+        "Power BI Page 3 of 4 - SMS Reminder Analysis comparing attendance volume and waiting-time confounding."
       ),
       richP(
         [
@@ -408,14 +408,14 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case2-margin.jpg",
         "Profitability Analysis Power BI page",
-        "Power BI Page 4 of 8 — Profitability Analysis showing small home categories leading gross margin (~51.2%–51.7%)."
+        "Power BI Page 4 of 8 - Profitability Analysis showing small home categories leading gross margin (~51.2%–51.7%)."
       ),
       p("Key Findings & Recommendations", "h2"),
       ...bullets([
         [
           { text: "Channel concentration risk: ", strong: true },
           {
-            text: "83.3% of revenue ($890.3M) flowed through the Web channel, whereas the offline Local Store logged a single $34,928 order in three years—operating in practice as a web-only business.",
+            text: "83.3% of revenue ($890.3M) flowed through the Web channel, whereas the offline Local Store logged a single $34,928 order in three years - operating in practice as a web-only business.",
           },
         ],
         [
@@ -427,7 +427,7 @@ export const projectsData: ProjectType[] = [
         [
           { text: "Revenue rank is not margin rank: ", strong: true },
           {
-            text: "Games led revenue ($200.3M) at 42.6% margin, while smaller lines—Bedding & Bath (51.7%), Home Décor (51.3%), and Home Improvement (51.2%)—delivered the highest profitability per dollar. Recommended bundling high-margin home categories and reviewing pricing on low-margin electronics (38.3–38.5%).",
+            text: "Games led revenue ($200.3M) at 42.6% margin, while smaller lines - Bedding & Bath (51.7%), Home Décor (51.3%), and Home Improvement (51.2%) - delivered the highest profitability per dollar. Recommended bundling high-margin home categories and reviewing pricing on low-margin electronics (38.3–38.5%).",
           },
         ],
         [
@@ -440,7 +440,7 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case2-channels.jpg",
         "Channel Performance Power BI page",
-        "Power BI Page 5 of 8 — Channel Performance breakdown highlighting 83.3% Web reliance."
+        "Power BI Page 5 of 8 - Channel Performance breakdown highlighting 83.3% Web reliance."
       ),
     ],
   },
@@ -495,7 +495,7 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case3-ai.jpg",
         "AI Adoption Power BI page",
-        "Power BI Page 4 of 4 — AI Adoption: 47.1% daily AI usage overall, peaking at 51.1% among developers aged 25–34."
+        "Power BI Page 4 of 4 - AI Adoption: 47.1% daily AI usage overall, peaking at 51.1% among developers aged 25–34."
       ),
       p("Key Findings & Workforce Recommendations", "h2"),
       ...bullets([
@@ -525,7 +525,7 @@ export const projectsData: ProjectType[] = [
       imgBlock(
         "/dashboards/case3-pay.jpg",
         "Compensation Power BI page",
-        "Power BI Page 3 of 4 — Median yearly compensation by developer role, experience band, and country (n ≥ 100)."
+        "Power BI Page 3 of 4 - Median yearly compensation by developer role, experience band, and country (n ≥ 100)."
       ),
     ],
   },
@@ -577,14 +577,14 @@ export const heroesData: HeroeType[] = [
   {
     _id: "cred-7",
     _createdAt: "2026-10-01",
-    name: "IRENA Hackathon — Top 4 SEA",
+    name: "IRENA Hackathon - Top 4 SEA",
     url: "https://www.irena.org",
     met: true,
   },
   {
     _id: "cred-8",
     _createdAt: "2026-11-01",
-    name: "ICMMBI — 2 Conference Papers",
+    name: "ICMMBI - 2 Conference Papers",
     url: "/about#conference-research",
     met: true,
   },
@@ -607,7 +607,7 @@ export const postsData: PostType[] = [
     title: "Why Raw SMS Comparisons Mislead in Appointment No-Show Analysis",
     slug: "sms-confounding-in-appointment-no-shows",
     description:
-      "How waiting-time distributions skew naive SMS reminder comparisons across 110,527 clinic appointments—and how to communicate observational limits clearly to stakeholders.",
+      "How waiting-time distributions skew naive SMS reminder comparisons across 110,527 clinic appointments - and how to communicate observational limits clearly to stakeholders.",
     coverImage: {
       image: "/dashboards/case1-sms.jpg",
       lqip: "",
@@ -637,7 +637,7 @@ export const postsData: PostType[] = [
       p("Checking the Confounder: Booking Lead Time", "h2"),
       richP([
         {
-          text: "Stopping at that single chart would lead to the wrong business conclusion—that reminders hurt attendance. Segmenting the dataset in SQL Server by ",
+          text: "Stopping at that single chart would lead to the wrong business conclusion - that reminders hurt attendance. Segmenting the dataset in SQL Server by ",
         },
         { text: "waiting days between scheduling and appointment", strong: true },
         {
@@ -652,7 +652,7 @@ export const postsData: PostType[] = [
       p("Translating Honest Analysis into Product Requirements", "h2"),
       richP([
         {
-          text: "Furthermore, the historical dataset only logs SMS receipt—not reminder timestamp, read status, or whether the patient had an easy way to reschedule. That insight directly shaped the proposed self-service specification (12 Jira user stories, Gherkin criteria, and 38 RTM test cases): giving long-lead patients a one-tap link to confirm, reschedule, or release slots early, paired with a realistic ",
+          text: "Furthermore, the historical dataset only logs SMS receipt - not reminder timestamp, read status, or whether the patient had an easy way to reschedule. That insight directly shaped the proposed self-service specification (12 Jira user stories, Gherkin criteria, and 38 RTM test cases): giving long-lead patients a one-tap link to confirm, reschedule, or release slots early, paired with a realistic ",
         },
         { text: "18.19% proposed pilot target", strong: true },
         { text: " to validate post-launch." },
@@ -696,7 +696,7 @@ export const postsData: PostType[] = [
         },
         { text: "Gross Profit Margin %", strong: true },
         {
-          text: " flips the catalogue: smaller home categories—Bedding & Bath (51.7%), Home Décor (51.3%), and Home Improvement (51.2%)—are the highest-margin lines per dollar sold, whereas large mobile/hardware lines (Samsung 38.3%, Headphone 38.4%, iPhone 38.5%) trail the company average by nearly four percentage points.",
+          text: " flips the catalogue: smaller home categories - Bedding & Bath (51.7%), Home Décor (51.3%), and Home Improvement (51.2%) - are the highest-margin lines per dollar sold, whereas large mobile/hardware lines (Samsung 38.3%, Headphone 38.4%, iPhone 38.5%) trail the company average by nearly four percentage points.",
         },
       ]),
       p("Separating Market Size from Manager Performance", "h2"),

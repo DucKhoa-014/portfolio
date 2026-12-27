@@ -24,7 +24,7 @@ export default function SharePost({ title, slug, description }: props) {
       icon: BiLogoTwitter,
       name: "Twitter",
       shareUrl: `https://twitter.com/intent/tweet?text=${encodeURIComponent(
-        `${title} — by Ngo Duc Khoa`
+        `${title} - by Ngo Duc Khoa`
       )}%0A%0A${postUrl}`,
     },
     {

@@ -39,8 +39,7 @@ export default async function About() {
             <Slide>
               <h1 className="font-incognito font-semibold tracking-tight sm:text-5xl text-3xl lg:leading-tight basis-1/2 mb-8">
                 I&apos;m {profile?.fullName ?? "Ngo Duc Khoa"}. I live in{" "}
-                {profile?.location ?? "Ho Chi Minh City, Vietnam"}, where I turn
-                raw data into clear decisions.
+                {profile?.location ?? "Ho Chi Minh City, Vietnam"}.
               </h1>
 
               <div className="dark:text-zinc-400 text-zinc-600 leading-relaxed">
