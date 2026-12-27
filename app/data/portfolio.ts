@@ -89,7 +89,7 @@ export const profileData: ProfileType = {
   fullName: "Ngo Duc Khoa",
   headline: "Data & Business Analyst turning raw data into actionable insights.",
   profileImage: {
-    image: "/khoa-profile.png",
+    image: "/about-illustration.jpg",
     lqip: "",
     alt: "Ngo Duc Khoa - Data & Business Analyst",
   },
