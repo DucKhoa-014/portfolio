@@ -97,7 +97,8 @@ export const profileData: ProfileType = {
     "I'm Ngo Duc Khoa, a Business Administration graduate based in Ho Chi Minh City, Vietnam, open to local and international opportunities. I combine SQL, Python, Excel, and Power BI with structured business analysis to diagnose operational problems and deliver clear, practical recommendations.",
   email: "duckhoa014@gmail.com",
   location: "Ho Chi Minh City, Vietnam",
-  resumeURL: "/contact",
+  // Place your public-safe résumé PDF at public/resume.pdf (or paste a share link here)
+  resumeURL: "/resume.pdf",
   og: "/khoa-profile.png",
   fullBio: [
     richP([

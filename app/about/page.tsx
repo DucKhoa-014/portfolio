@@ -3,13 +3,12 @@ import { Metadata } from "next";
 import { profileQuery } from "@/lib/sanity.query";
 import type { ProfileType } from "@/types";
 import { PortableText } from "@portabletext/react";
-import { BiEnvelope, BiLinkExternal, BiLogoGithub } from "react-icons/bi";
+import { BiEnvelope, BiLinkExternal, BiSolidDownload } from "react-icons/bi";
 import { CustomPortableText } from "../components/shared/CustomPortableText";
 import Heroes from "../components/pages/Heroes";
 import Usage from "../components/pages/Usage";
 import { Slide } from "../animation/Slide";
 import { sanityFetch } from "@/lib/sanity.client";
-import RefLink from "../components/shared/RefLink";
 
 export const metadata: Metadata = {
   title: "About | Ngo Duc Khoa",
@@ -75,20 +74,25 @@ export default async function About() {
                 <div className="flex flex-col text-center gap-y-4">
                   <div className="flex items-center gap-x-3">
                     <a
-                      href="/contact"
+                      href={profile?.resumeURL || "/resume.pdf"}
+                      target="_blank"
+                      rel="noreferrer noopener"
                       className="flex items-center justify-center text-center gap-x-2 basis-[85%] dark:bg-primary-bg bg-zinc-100 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 rounded-md py-2 text-lg font-incognito font-semibold"
                     >
-                      Get in Touch <BiLinkExternal className="text-base" />
+                      View R&eacute;sum&eacute; <BiLinkExternal className="text-base" />
                     </a>
-                    <RefLink
-                      href="https://github.com/DucKhoa-014"
+                    <a
+                      href={profile?.resumeURL || "/resume.pdf"}
+                      download="Ngo-Duc-Khoa-Resume.pdf"
                       className="flex items-center justify-center text-center dark:text-primary-color text-secondary-color hover:underline basis-[15%] dark:bg-primary-bg bg-zinc-100 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 rounded-md py-3 text-lg"
+                      title="Download Résumé"
+                      aria-label="Download Résumé"
                     >
-                      <BiLogoGithub
-                        className="text-xl"
-                        aria-label="GitHub Profile"
+                      <BiSolidDownload
+                        className="text-lg"
+                        aria-hidden="true"
                       />
-                    </RefLink>
+                    </a>
                   </div>
 
                   <a
