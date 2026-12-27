@@ -1,0 +1,75 @@
+import Image from "next/image";
+import { postsQuery } from "@/lib/sanity.query";
+import { PostType } from "@/types";
+import EmptyState from "../shared/EmptyState";
+import { BiSolidTime } from "react-icons/bi";
+import { formatDate } from "../../utils/date";
+import { HiCalendar } from "react-icons/hi";
+import { sanityFetch } from "@/lib/sanity.client";
+import { readTime } from "@/app/utils/readTime";
+import { toPlainText } from "@portabletext/react";
+
+const fallbackImage = "/project.png";
+
+export default async function Posts() {
+  const posts: PostType[] = await sanityFetch({
+    query: postsQuery,
+    tags: ["Post"],
+  });
+
+  return (
+    <section>
+      {posts.length > 0 ? (
+        <div className="flex flex-col lg:max-w-[950px] max-w-full lg:gap-y-8 gap-y-12 mb-12">
+          {posts.map((post) =>
+            post.isPublished !== true ? null : (
+              <article key={post._id}>
+                <a
+                  href={`/blog/${post.slug}`}
+                  className="flex lg:flex-row flex-col lg:items-center items-start gap-8 dark:bg-primary-bg bg-secondary-bg p-6 rounded-lg border dark:border-zinc-800 border-zinc-200 group"
+                >
+                  <div className="relative lg:w-[450px] lg:h-52 w-full h-56 overflow-clip rounded-md bg-white border dark:border-zinc-800 border-zinc-200 flex-shrink-0">
+                    <Image
+                      src={post.coverImage?.image || fallbackImage}
+                      className="object-contain p-2 group-hover:scale-105 duration-300"
+                      alt={post.coverImage?.alt || post.title}
+                      fill
+                      placeholder={post.coverImage?.lqip ? "blur" : "empty"}
+                      blurDataURL={post.coverImage?.lqip || undefined}
+                    />
+                  </div>
+                  <div className="max-w-lg">
+                    <h2 className="max-w-md text-2xl font-semibold tracking-tight mb-4">
+                      {post.title}
+                    </h2>
+                    <p className="dark:text-zinc-400 text-zinc-600 text-[0.95rem]">
+                      {post.description}
+                    </p>
+                    <div className="flex items-center gap-x-4 mt-3 text-sm">
+                      <div className="flex items-center gap-x-2">
+                        <HiCalendar />
+                        <time
+                          dateTime={post.date ? post.date : post._createdAt}
+                        >
+                          {post.date
+                            ? formatDate(post.date)
+                            : formatDate(post._createdAt)}
+                        </time>
+                      </div>
+                      <div className="flex items-center gap-x-2">
+                        <BiSolidTime />
+                        <div>{readTime(toPlainText(post.body))}</div>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </article>
+            )
+          )}
+        </div>
+      ) : (
+        <EmptyState value="Blog Post" />
+      )}
+    </section>
+  );
+}
