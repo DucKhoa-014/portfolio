@@ -101,17 +101,9 @@ export const profileData: ProfileType = {
   resumeURL: "/resume.pdf",
   og: "/khoa-profile.png",
   fullBio: [
-    richP([
-      {
-        text: "I am a Business Administration graduate specializing in International Business who works at the intersection of ",
-      },
-      { text: "data analytics", strong: true },
-      { text: " and ", },
-      { text: "business requirements engineering", strong: true },
-      {
-        text: ". I focus on turning messy operational and survey datasets into dashboards, build-ready specifications, and recommendations teams can act on.",
-      },
-    ]),
+    p(
+      "I am a Business Administration graduate specializing in International Business who works at the intersection of data analytics and business requirements engineering. I focus on turning messy operational and survey datasets into dashboards, build-ready specifications, and recommendations teams can act on."
+    ),
     p("Soft Skills", "h2"),
     ...bullets([
       [
