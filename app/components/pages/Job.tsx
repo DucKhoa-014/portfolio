@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { jobQuery } from "@/lib/sanity.query";
 import type { JobType } from "@/types";
 import { extracurricularData, educationData } from "@/app/data/portfolio";
@@ -6,20 +5,15 @@ import { formatDate } from "../../utils/date";
 import { Slide } from "../../animation/Slide";
 import { sanityFetch } from "@/lib/sanity.client";
 import EmptyState from "../shared/EmptyState";
+import ThemeIcon from "../shared/ThemeIcon";
 import { RiBriefcase3Fill } from "react-icons/ri";
 import { BiBookBookmark } from "react-icons/bi";
 
 function TimelineCard({ item }: { item: JobType }) {
   return (
     <div className="flex items-start lg:gap-x-6 gap-x-4 max-w-2xl relative before:absolute before:bottom-0 before:top-[5rem] before:left-9 before:w-[1px] before:h-[calc(100%-70px)] dark:before:bg-zinc-800 before:bg-zinc-200">
-      <div className="grid place-items-center dark:bg-primary-bg bg-secondary-bg border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] p-2 rounded-md overflow-clip relative">
-        <Image
-          src={item.logo}
-          className="object-cover duration-300"
-          alt={`${item.name} logo`}
-          width={50}
-          height={50}
-        />
+      <div className="grid place-items-center dark:bg-zinc-800 bg-zinc-100 border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] p-2 rounded-md overflow-clip relative dark:text-primary-color text-tertiary-color transition-colors duration-200">
+        <ThemeIcon logo={item.logo} className="w-11 h-11" />
       </div>
       <div className="flex flex-col items-start">
         <h3 className="text-xl font-semibold">{item.name}</h3>
@@ -66,7 +60,7 @@ export default async function Job() {
                 key={edu._id}
                 className="flex items-start lg:gap-x-6 gap-x-4 max-w-2xl"
               >
-                <div className="grid place-items-center dark:bg-primary-bg bg-secondary-bg border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] rounded-md text-3xl dark:text-primary-color text-tertiary-color">
+                <div className="grid place-items-center dark:bg-zinc-800 bg-zinc-100 border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] rounded-md text-3xl dark:text-primary-color text-tertiary-color transition-colors duration-200">
                   <BiBookBookmark aria-hidden="true" />
                 </div>
                 <div className="flex flex-col items-start">

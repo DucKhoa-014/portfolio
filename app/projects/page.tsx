@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Metadata } from "next";
 import { projectsQuery } from "@/lib/sanity.query";
 import type { ProjectType } from "@/types";
@@ -6,6 +5,7 @@ import EmptyState from "../components/shared/EmptyState";
 import { Slide } from "../animation/Slide";
 import { sanityFetch } from "@/lib/sanity.client";
 import PageHeading from "../components/shared/PageHeading";
+import ThemeIcon from "../components/shared/ThemeIcon";
 
 export const metadata: Metadata = {
   title: "Projects | Ngo Duc Khoa",
@@ -39,18 +39,14 @@ export default async function Project() {
               <a
                 href={`/projects/${project.slug}`}
                 key={project._id}
-                className="flex items-center gap-x-4 dark:bg-primary-bg bg-zinc-50 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 p-4 rounded-lg"
+                className="flex items-center gap-x-4 dark:bg-primary-bg bg-zinc-50 border dark:border-zinc-800 border-zinc-200 hover:dark:border-zinc-700 hover:border-zinc-300 p-4 rounded-lg duration-200"
               >
                 {project.logo ? (
-                  <Image
-                    src={project.logo}
-                    width={60}
-                    height={60}
-                    alt={project.name}
-                    className="dark:bg-zinc-800 bg-zinc-100 rounded-md p-2 flex-shrink-0"
-                  />
+                  <div className="grid place-items-center dark:bg-zinc-800 bg-zinc-100 rounded-md w-[60px] h-[60px] flex-shrink-0 dark:text-primary-color text-tertiary-color transition-colors duration-200">
+                    <ThemeIcon logo={project.logo} className="w-9 h-9" />
+                  </div>
                 ) : (
-                  <div className="dark:bg-primary-bg bg-zinc-50 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 p-2 rounded-lg text-3xl">
+                  <div className="grid place-items-center dark:bg-zinc-800 bg-zinc-100 rounded-md w-[60px] h-[60px] flex-shrink-0 text-3xl transition-colors duration-200">
                     📊
                   </div>
                 )}
