@@ -74,7 +74,7 @@ export default async function About() {
                 <div className="flex flex-col text-center gap-y-4">
                   <div className="flex items-center gap-x-3">
                     <a
-                      href={profile?.resumeURL || "/resume.pdf"}
+                      href={profile?.resumeURL || "/Duc%20Khoa%20Ngo%20-%20CV.pdf"}
                       target="_blank"
                       rel="noreferrer noopener"
                       className="flex items-center justify-center text-center gap-x-2 basis-[85%] dark:bg-primary-bg bg-zinc-100 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 rounded-md py-2 text-lg font-incognito font-semibold"
@@ -82,8 +82,8 @@ export default async function About() {
                       View R&eacute;sum&eacute; <BiLinkExternal className="text-base" />
                     </a>
                     <a
-                      href={profile?.resumeURL || "/resume.pdf"}
-                      download="Ngo-Duc-Khoa-Resume.pdf"
+                      href={profile?.resumeURL || "/Duc%20Khoa%20Ngo%20-%20CV.pdf"}
+                      download="Duc Khoa Ngo - CV.pdf"
                       className="flex items-center justify-center text-center dark:text-primary-color text-secondary-color hover:underline basis-[15%] dark:bg-primary-bg bg-zinc-100 border border-transparent dark:hover:border-zinc-700 hover:border-zinc-200 rounded-md py-3 text-lg"
                       title="Download Résumé"
                       aria-label="Download Résumé"
