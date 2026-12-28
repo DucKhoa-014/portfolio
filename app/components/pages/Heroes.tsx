@@ -3,7 +3,6 @@ import { HeroeType } from "@/types";
 import EasterEgg from "../shared/EasterEgg";
 import { Slide } from "../../animation/Slide";
 import { sanityFetch } from "@/lib/sanity.client";
-import RefLink from "../shared/RefLink";
 
 export default async function Heroes() {
   const heroes: HeroeType[] = await sanityFetch({
@@ -30,14 +29,13 @@ export default async function Heroes() {
             className="flex items-center gap-x-2 dark:bg-primary-bg bg-zinc-100 border dark:border-zinc-800 border-zinc-200 rounded-md px-2 py-1"
           >
             <EasterEgg isMet={heroe.met} />
-            <RefLink
-              href={heroe.url}
-              className={`font-incognito tracking-wide hover:underline ${
-                heroe.met && "dark:text-green-300 text-green-800"
+            <span
+              className={`font-incognito tracking-wide ${
+                heroe.met ? "dark:text-green-300 text-green-800" : ""
               }`}
             >
               {heroe.name}
-            </RefLink>
+            </span>
           </li>
         ))}
       </ul>

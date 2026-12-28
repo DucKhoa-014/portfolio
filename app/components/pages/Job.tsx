@@ -5,7 +5,6 @@ import { extracurricularData, educationData } from "@/app/data/portfolio";
 import { formatDate } from "../../utils/date";
 import { Slide } from "../../animation/Slide";
 import { sanityFetch } from "@/lib/sanity.client";
-import RefLink from "../shared/RefLink";
 import EmptyState from "../shared/EmptyState";
 import { RiBriefcase3Fill } from "react-icons/ri";
 import { BiBookBookmark } from "react-icons/bi";
@@ -13,10 +12,7 @@ import { BiBookBookmark } from "react-icons/bi";
 function TimelineCard({ item }: { item: JobType }) {
   return (
     <div className="flex items-start lg:gap-x-6 gap-x-4 max-w-2xl relative before:absolute before:bottom-0 before:top-[5rem] before:left-9 before:w-[1px] before:h-[calc(100%-70px)] dark:before:bg-zinc-800 before:bg-zinc-200">
-      <RefLink
-        href={item.url}
-        className="grid place-items-center dark:bg-primary-bg bg-secondary-bg border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] p-2 rounded-md overflow-clip relative"
-      >
+      <div className="grid place-items-center dark:bg-primary-bg bg-secondary-bg border dark:border-zinc-800 border-zinc-200 min-h-[80px] min-w-[80px] p-2 rounded-md overflow-clip relative">
         <Image
           src={item.logo}
           className="object-cover duration-300"
@@ -24,7 +20,7 @@ function TimelineCard({ item }: { item: JobType }) {
           width={50}
           height={50}
         />
-      </RefLink>
+      </div>
       <div className="flex flex-col items-start">
         <h3 className="text-xl font-semibold">{item.name}</h3>
         <p>{item.jobTitle}</p>
