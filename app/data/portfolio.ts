@@ -132,7 +132,7 @@ export const profileData: ProfileType = {
         { text: " - Relational schema preparation, indexing, and analytical queries" },
       ],
       [
-        { text: "Microsoft Excel (MOS Certified)", href: "https://www.microsoft.com/microsoft-365/excel" },
+        { text: "Microsoft Excel", href: "https://www.microsoft.com/microsoft-365/excel" },
         { text: " - Pivot cross-checks, quantitative modeling, and spreadsheet analysis" },
       ],
       [
