@@ -34,6 +34,11 @@ export const metadata: Metadata = {
     description: options.description,
     images: options.ogImage,
   },
+  icons: {
+    icon: "/logo.png?v=3",
+    shortcut: "/logo.png?v=3",
+    apple: "/logo.png?v=3",
+  },
   alternates: {
     canonical: options.url,
   },
